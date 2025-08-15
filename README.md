@@ -15,8 +15,9 @@ DB_PASSWORD=
 
 ## install dependencies
 1. composer install
-2. php artisan migare --seed atau php artisan migrate:fresh --seed (agar reset dbnya)
-3. php artisan key:generate
+2. Buat database terlebih dahulu di posgreSQL
+3. lalu php artisan migare --seed atau php artisan migrate:fresh --seed (agar reset dbnya)
+4. php artisan key:generate
 
 ## run project
 1. jalankan perintah berikut di terminal php artisan serve
